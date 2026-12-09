@@ -1,6 +1,6 @@
 # Crucify signed rule updates
 
-This public repository distributes signed Crucify rule-update packages only. The application source remains in the separate private repository `MI-OM/crucify`.
+This public repository distributes signed Crucify rule-update packages only. The application source is hosted separately.
 
 Each published GitHub Release must include these three assets:
 
